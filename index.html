@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maxshife Services</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f9fbff;
+}
+
+/* 🔵 ANNOUNCEMENT BAR */
+.koushik-an01-announcement-bar {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  padding: 10px 0;
+  overflow: hidden;
+}
+
+.koushik-an01-announcement-track {
+  display: flex;
+  width: max-content;
+  animation: scroll 25s linear infinite;
+}
+
+.koushik-an01-announcement-content {
+  display: flex;
+  gap: 40px;
+  padding-right: 40px;
+}
+
+.koushik-an01-announcement-text {
+  color: white;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+@keyframes scroll {
+  100% { transform: translateX(-50%); }
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(135deg, #ff4da6, #ff85c1);
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* 🔥 BANNER FIXED */
+.banner {
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  overflow: hidden;
+}
+
+.banner img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* CONTAINER */
+.container {
+  padding: 20px;
+}
+
+/* SERVICES */
+.services {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.card {
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.card:hover {
+  background: #ff4da6;
+  color: white;
+}
+
+/* 📱 PORTFOLIO FIX */
+.portfolio-row {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 10px;
+}
+
+.phone {
+  min-width: 200px;
+  height: 420px;
+  background: black;
+  border-radius: 30px;
+  padding: 12px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* notch */
+.phone::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70px;
+  height: 6px;
+  background: #333;
+  border-radius: 10px;
+}
+
+.screen {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #000;
+}
+
+/* WHATSAPP */
+.floating {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+.floating img {
+  width: 60px;
+}
+
+@media (max-width:600px){
+  .grid { grid-template-columns:1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🔵 ANNOUNCEMENT -->
+<div class="koushik-an01-announcement-bar">
+  <div class="koushik-an01-announcement-track">
+    <div class="koushik-an01-announcement-content">
+      <span class="koushik-an01-announcement-text">🚀 Website Development</span>
+      <span class="koushik-an01-announcement-text">📱 Android App Development</span>
+      <span class="koushik-an01-announcement-text">⚡ Fast Delivery</span>
+      <span class="koushik-an01-announcement-text">💬 WhatsApp Support</span>
+    </div>
+    <div class="koushik-an01-announcement-content">
+      <span class="koushik-an01-announcement-text">🚀 Website Development</span>
+      <span class="koushik-an01-announcement-text">📱 Android App Development</span>
+      <span class="koushik-an01-announcement-text">⚡ Fast Delivery</span>
+      <span class="koushik-an01-announcement-text">💬 WhatsApp Support</span>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+  <h1>Maxshife</h1>
+  <p>Premium Digital Services</p>
+   <p>by buynsofts</p>
+</div>
+
+<!-- 🔥 BANNER -->
+<div class="banner">
+  <img id="bannerSlide" src="https://drive.google.com/thumbnail?id=1trJBTMNz-yJFXzPFpfwcK6o99KBjcN6H&sz=w1000">
+</div>
+
+<div class="container">
+
+<div class="services">
+<h2>Our Services</h2>
+<div class="grid">
+<div class="card">Website Development</div>
+<div class="card">App Development</div>
+<div class="card">Digital Marketing</div>
+<div class="card">Custom Solutions</div>
+</div>
+</div>
+
+<br>
+
+<!-- 📱 PORTFOLIO -->
+<div class="portfolio-row">
+
+<div class="phone"><div class="screen">
+<img src="https://drive.google.com/thumbnail?id=1sWa0c_sfljQoCMGvbhYNB3BjAjGiCi3v&sz=w1000">
+</div></div>
+
+<div class="phone"><div class="screen">
+<img src="https://drive.google.com/thumbnail?id=136HrqKJonq9sLKLILzgSdprCifyUahrf&sz=w1000">
+</div></div>
+
+<div class="phone"><div class="screen">
+<img src="https://drive.google.com/thumbnail?id=1AwH-kBN_GuVWo-D_WL2S7SxagKlFl3PV&sz=w1000">
+</div></div>
+
+<div class="phone"><div class="screen">
+<img src="https://drive.google.com/thumbnail?id=1W7K8yesvWGbK4p5V5HKWGndoxFSYsj2v&sz=w1000">
+</div></div>
+
+</div>
+
+</div>
+
+<!-- WHATSAPP -->
+<a class="floating" href="https://wa.me/918327045614">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png">
+</a>
+
+<script>
+let banners = [
+"https://drive.google.com/thumbnail?id=1trJBTMNz-yJFXzPFpfwcK6o99KBjcN6H&sz=w1000",
+"https://drive.google.com/thumbnail?id=1c5dLX8TlI-hGl0PsH8FqpG26bw7n58eV&sz=w1000"
+];
+
+let i=0;
+setInterval(()=>{
+i=(i+1)%banners.length;
+document.getElementById("bannerSlide").src=banners[i];
+},3000);
+</script>
+
+</body>
+</html>
